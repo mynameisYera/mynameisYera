@@ -4,7 +4,7 @@
 
 Flutter Developer | Mobile App Enthusiast | Lifelong Learner
 
-Welcome to my GitHub profile! I'm Yernasip, an 18-year-old Flutter developer passionate about crafting intuitive and high-performance mobile applications. Currently, I work at Nomad Engineers, where I tackle exciting projects and expand my skills in cross-platform development. Before that, I interned at Jigi Too, gaining valuable experience in the field.
+Welcome to my GitHub profile! I'm Yernasip, an 18-year-old Flutter developer passionate about crafting intuitive and high-performance mobile applications.
 <img width="400px" align="right" src="https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
 
 🌱 **What I'm Focusing On**  
